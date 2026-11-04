@@ -134,5 +134,5 @@ pip install numpy pandas scikit-learn matplotlib seaborn
 
 ## 👥 Authors
 
-* **Kreshnayogi Dava Berliansyach** (22/496686/PA/21352)
-* **Fathi Al Adha Hylmi** (22/492195/PA/21088)
+* **Kreshnayogi Dava Berliansyach**
+* **Fathi Al Adha Hylmi**
