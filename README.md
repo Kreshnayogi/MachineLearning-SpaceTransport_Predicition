@@ -1,6 +1,6 @@
 # Spaceship Titanic: Passenger Transportation Prediction
 
-An end-to-end Scikit-Learn classification pipeline for Kaggle's [**Spaceship Titanic**](https://www.kaggle.com/competitions/spaceship-titanic/data) competition, predicting whether passengers were transported to an alternate dimension using demographic, cabin, and onboard spending features (**8,693** training / **4,277** test passengers). Combining median/mode imputation, feature scaling, one-hot encoding, and a **Random Forest Classifier** inside a unified `Pipeline`, the model achieved **78.8% validation accuracy** (**0.79 macro F1**) and a closely matching **0.78816 Kaggle public leaderboard score**.
+An Scikit-Learn classification pipeline for Kaggle's [**Spaceship Titanic**](https://www.kaggle.com/competitions/spaceship-titanic/data) competition, predicting whether passengers were transported to an alternate dimension using demographic, cabin, and onboard spending features (**8,693** training / **4,277** test passengers). Combining median/mode imputation, feature scaling, one-hot encoding, and a **Random Forest Classifier** inside a unified `Pipeline`, the model achieved **78.8% validation accuracy** (**0.79 macro F1**) and a closely matching **0.78816 Kaggle public leaderboard score**.
 
 ## Key Exploratory Insights
 
